@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm lint)",
+      "Bash(pnpm typecheck)",
+      "Bash(pnpm test)",
+      "Bash(pnpm build)",
+      "Bash(git status)",
+      "Bash(git diff)",
+      "Bash(git branch)"
+    ],
+    "deny": [
+      "Bash(git push origin main)",
+      "Bash(rm -rf *)"
+    ]
+  }
+}
