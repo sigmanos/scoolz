@@ -1,2 +1,28 @@
 .claude/settings.local.json
 .env*.local
+
+# dependencies
+/node_modules
+
+# Next.js
+/.next/
+/out/
+/build
+
+# test output
+/coverage
+
+# environment files
+.env*
+!.env.example
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# local files
+.DS_Store
+*.pem
+.vercel
+npm-debug.log*
+.pnpm-debug.log*
